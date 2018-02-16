@@ -1,3 +1,3 @@
-No
-Fucking
-Way
+* No
+* Fucking
+* Way
